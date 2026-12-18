@@ -138,7 +138,11 @@ pip install -r requirements.txt
 ```
 Instale os navegadores do Playwright:
 ```bash
-pip install playwright
+playwright install
+```
+Instale os navegadores do Playwright:
+```bash
+npm install -g allure-commandline # Instala o Allure CLI
 ```
 Para executar os testes:
 ```bash
